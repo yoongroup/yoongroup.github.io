@@ -4,6 +4,7 @@ aliases:
   - Y. Kim
   - Y. J. Kim
   - Yu J. Kim
+  - Yujin Kim
 image: images/headshots/yujin_kim.jpeg
 role: current-intern
 links:
