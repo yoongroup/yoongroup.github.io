@@ -4,6 +4,7 @@ aliases:
   - S. Yoo
   - S. Y. Yoo
   - Seok Y. Yoo
+  - Seok Yeol Yoo
 image: images/headshots/seok_yeol_yoo.jpg
 role: current-innocore-postdoc
 links:
