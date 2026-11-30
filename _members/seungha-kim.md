@@ -4,6 +4,7 @@ aliases:
   - S. Kim
   - S. H. Kim
   - Seung H. Kim
+  - Seungha Kim
 image: images/headshots/seungha_kim.jpg
 role: current-grad
 links:
