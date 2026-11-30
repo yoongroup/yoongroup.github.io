@@ -1,3 +1,14 @@
+- id: doi:10.26434/chemrxiv.15012866/v1
+  title: 'CHAVIS: Chemical Heuristics for Automated, Validated Identification of Saddle Points on Metal Surfaces'
+  authors:
+  - <u>Seok Yeol Yoo</u>
+  - <u>Seungha Kim</u>
+  - <u>Yujin Kim</u>
+  - <u><b>Bohak Yoon*</b></u>
+  publisher: ChemRxiv
+  date: '2026-11-26'
+  image: ../images/research/chemrxiv_logo.png
+
 - id: doi:10.1039/D6SC03158G
   title: "Transient Bis(Carboranyl)boryl Anions"
   authors:
@@ -25,15 +36,15 @@
   date: '2026-02-06'
   image: ../images/research/yoon-group-research-2026-20.png
   
-- id: doi:10.26434/chemrxiv-2025-04xgt
-  title: "Bis(Carboranyl)boryl Anions"
-  authors:
-  - Kanika Vashisth
-  - Ragene Thornton
-  - <u><b>Bohak Yoon*</b></u>
-  - Caleb Martin<b>\*</b>
-  publisher: ChemRxiv
-  image: ../images/research/yoon-group-research-2025-19-rxiv.png
+#- id: doi:10.26434/chemrxiv-2025-04xgt
+#  title: "Bis(Carboranyl)boryl Anions"
+#  authors:
+#  - Kanika Vashisth
+#  - Ragene Thornton
+#  - <u><b>Bohak Yoon*</b></u>
+#  - Caleb Martin<b>\*</b>
+#  publisher: ChemRxiv
+#  image: ../images/research/yoon-group-research-2025-19-rxiv.png
 
 - id: doi:10.1016/j.seppur.2025.133908
   title: "Tailoring amine activators in MDEA/NHD/H2O biphasic absorbents for energy-efficient CO<sub>2</sub> capture: Mechanistic insights into polarity-driven phase separation and multi-component synergy"
