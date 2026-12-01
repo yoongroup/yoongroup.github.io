@@ -1,3 +1,14 @@
+- id: doi:10.26434/chemrxiv.15013106/v1
+  title: "Water-Mediated Bicarbonate Formation Dominates CO<sub>2</sub> Conversion by Amino Acid Ionic Liquids"
+  authors:
+  - <u>Seungha Kim<b>#</b></u>
+  - <u>Seok Yeol Yoo<b>#</b></u>
+  - <u>Yujin Kim<b>#</b></u>
+  - <u><b>Bohak Yoon*</b></u>
+  publisher: ChemRxiv
+  date: '2026-12-01'
+  image: ../images/research/chemrxiv_logo.png
+
 - id: doi:10.26434/chemrxiv.15012866/v1
   title: "CHAVIS: Chemical Heuristics for Automated, Validated Identification of Saddle Points on Metal Surfaces"
   authors:
